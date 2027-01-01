@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/forthius", "destination": "https://app.forthius.ai/forthius", "permanent": false },
+    { "source": "/forthius/", "destination": "https://app.forthius.ai/forthius", "permanent": false },
+    { "source": "/login", "destination": "https://app.forthius.ai/", "permanent": false }
+  ]
+}
