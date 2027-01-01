@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/capital", "destination": "https://app.forthius.ai/capital", "permanent": false },
+    { "source": "/capital/", "destination": "https://app.forthius.ai/capital", "permanent": false },
+    { "source": "/login", "destination": "https://app.forthius.ai/", "permanent": false }
+  ]
+}
